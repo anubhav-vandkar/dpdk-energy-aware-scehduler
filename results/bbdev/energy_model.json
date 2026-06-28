@@ -1,0 +1,21 @@
+{
+  "source": "bbdev_profiler + calibrate_energy.py",
+  "cpu_tdp_W": 28.0,
+  "P_BB_model": {
+    "P_idle_W": 4.199999999999996,
+    "k_slope_W": 23.800000000000015,
+    "r_squared": 1.0,
+    "cpu_tdp_W": 28.0,
+    "u_min": 0.1429,
+    "u_max": 0.95,
+    "fit_note": "P_BB(u) = P_idle + k * u, u in [0,1]"
+  },
+  "alpha_BB_W_per_ue": 0.04149807403405878,
+  "eta_PA": 0.35,
+  "tx_power_dbm": 40.0,
+  "total_rbs": 52.0,
+  "P_RF_per_rb": 0.08,
+  "cooling_coeff": 0.15,
+  "P_fronthaul_opt8": 10.0,
+  "P_fronthaul_opt72": 2.0
+}
